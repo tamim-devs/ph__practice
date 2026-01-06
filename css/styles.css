@@ -1,0 +1,283 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+ul,li,ol,a{
+    text-decoration: none;
+    list-style-type: none;
+}
+
+.container{
+    width: 90%;
+    max-width: 1144px;
+    margin: 0 auto;    
+}
+
+
+#banner{
+    background-image: url('../images/banner/banner1.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 216px 0 166px 0;
+
+}
+
+#banner .container{
+    display: flex;
+    justify-content: flex-end;
+}
+
+.banner__item{
+    max-width: 525px;
+    text-align: right;
+}
+.banner__item h1{
+    font-size: 65px;
+    font-weight: 700;
+    font-family: "Work Sans", sans-serif;
+    margin-bottom: 24px;
+}
+
+.banner__item p {
+    font-size: 16px;
+    line-height: 26px;
+    font-family: "Work Sans", sans-serif;
+    color: #444343;
+    margin-bottom: 32px;
+}
+.banner__btn button{
+    padding: 20px 25px;
+    background-color: #F15B22;
+    border: none;
+    font-family: "Work Sans", sans-serif;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#section_2{
+    padding: 130px 0 131px 0;
+    background: white;
+    margin: 0 auto;
+}
+
+.section__items{
+    display: flex;
+    align-items: center;
+    gap: 87px;
+}
+
+
+
+.section__content h2 {
+width: 288px;
+font-size: 40px;
+font-weight: 700;
+font-family: "Work Sans", sans-serif;
+margin-bottom: 24px;
+}
+
+.section__content p{
+width: 416px;
+font-size: 16px;
+line-height: 26px;
+font-family: "Work Sans", sans-serif;
+color: #444343;
+margin-bottom: 16px;
+} 
+
+.section_list ul li {
+    display: flex;
+    flex-direction: col;
+    gap: 8px;
+    font-size: 16px;
+    line-height: 26px;
+    font-family: "Work Sans", sans-serif;
+    color: #444343;
+    margin-bottom: 12px;
+}
+
+.section_list ul li span i{
+    color: #16D887;
+}
+
+#section_3{
+    margin: 130px 0px 131px 0px;
+}
+
+.section_items {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.plans_items{
+    text-align: center;
+    margin-bottom: 91px;
+}
+
+.plans_items h2{
+    font-size: 40px;
+    font-weight: 700;
+    font-family: "Work Sans", sans-serif;
+    margin-bottom: 55px;
+    color: #151414;
+}
+
+.plans__lists{
+    display: flex;
+    gap: 86px;
+    margin-bottom: 130px;
+}
+
+.plans__lists h3{
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+.plans__lists img{
+    margin-bottom: 16px;
+}
+.plans__lists p{
+    font-size: 25px;
+    color: #737272;
+    font-family: "Work Sans", sans-serif;
+}
+
+.plans_imgs{
+    background-image:linear-gradient(rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.12)),
+        url('../images/gradient2.png'), 
+        url('../images/watch.png');      
+    border-radius: 8px;
+    background-position: center, center;
+    background-repeat: no-repeat, no-repeat;
+    background-size: cover, cover;
+    padding: 59px 0;
+    margin-bottom: 130px;
+    overflow: hidden;
+}
+.plans_content {
+    margin-left: 64px;
+    width: 459px;
+}
+.plans_content h2{
+    color: white;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 47px;
+    text-align: left;
+    font-family: "Work Sans", sans-serif;
+    margin-bottom: 24px;
+}
+.plans_content button{
+    padding: 21px 36px 21px 36px;
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    color: tomato;
+    font-weight: 600;
+    background-color: white; 
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+footer{
+    padding-top: 130px;
+    padding-bottom: 131px;
+    background-color: #151414;
+}
+
+.footer__content h2{
+    font-size: 45px;
+    font-weight: 700;
+    font-family: "Work Sans", sans-serif;
+    color: white;
+    margin-bottom: 16px;
+}
+.footer__item{
+    display: flex;
+    align-items: start;
+    justify-content: space-around;
+}
+
+
+.footer__content p{
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400;
+    line-height: 26px;
+    color: white;
+    width: 485px;
+    margin-bottom: 24px;
+}
+
+.social{
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+}
+
+.social p{
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400;
+    line-height: 26px;
+    color: white;
+    width: 485px;
+}
+
+.social_links{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer__form h2{
+    font-size: 30px;
+    font-weight: 700;
+    font-family: "Work Sans", sans-serif;
+    color: white;
+    margin-bottom: 52px;
+}
+
+
+.footer__form form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.footer__form input{
+    width: 325px;
+    padding: 21px;
+    text-align: left;              /* ⭐ এটা main fix */
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    font-family: "Work Sans", sans-serif;
+}
+
+.footer__form input[type="email"]{
+    color: #737272;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.footer__form form button{
+    padding: 20px 36px 20px 36px;
+    background-color: white;
+    border: none;
+    font-family: "Work Sans", sans-serif;
+    color: #F15B22;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+}
